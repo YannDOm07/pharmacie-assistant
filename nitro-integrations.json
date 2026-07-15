@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "integrations": {
+    "database": [
+      {
+        "provider": "mongodb",
+        "envKey": "MONGODB_URI",
+        "database": "Yannick",
+        "addedAt": 1784122023744
+      }
+    ],
+    "auth": [],
+    "storage": [],
+    "functions": [],
+    "tools": []
+  }
+}

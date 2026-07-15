@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+src/widgets/node_modules/
+
+# Build output
+dist/
+build/
+.next/
+src/widgets/.next/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Nitrostack / Tauri / Studio
+.nitrostudio/
+src-tauri/target/
+nitrostack-out/

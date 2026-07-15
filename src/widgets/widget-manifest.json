@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2025-01-01T00:00:00.000Z",
+  "widgets": [
+    {
+      "name": "Medicine List",
+      "uri": "/medicine-list",
+      "description": "Displays a list of medicines with stock levels, images, and details",
+      "tags": [
+        "pharmacy",
+        "medicine",
+        "inventory"
+      ],
+      "examples": []
+    }
+  ]
+}
